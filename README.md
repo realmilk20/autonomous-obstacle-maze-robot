@@ -19,8 +19,8 @@ A dual-mode 4WD autonomous mobile robot built on an **Arduino Uno R3** capable o
 
 ## Demo Video & Documentation
 
-* **Technical Specification PDF:** [`docs/Obstacle_Avoidance_Robot_Documentation.pdf`](docs/Obstacle_Avoidance_Robot_Documentation.pdf)
-* **Competition Demo Video:** Add your video link here (e.g., YouTube/Drive link) or see `media/` if uploaded directly.
+* **Competition Demo Video:** [Watch Competition Demo on Google Drive](https://drive.google.com/file/d/1yHtwWiww_Wjf1h8jyAie2C-Oj5R0W3rU/view?usp=sharing)
+* **Technical Specification PDF:** [`Obstacle Avoidance & Maze Solving Robot — Technical Documentation new.pdf`](./Obstacle%20Avoidance%20%26%20Maze%20Solving%20Robot%20%E2%80%94%20Technical%20Documentation%20new.pdf)
 
 ## Safety & Verification Notes
 
